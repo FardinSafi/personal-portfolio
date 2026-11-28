@@ -2,6 +2,7 @@ export type StationId =
   | 'experience'
   | 'projects'
   | 'research'
+  | 'coursework'
   | 'about'
   | 'recs'
   | 'contact'
@@ -11,7 +12,7 @@ export type Station = {
   path: string
   label: string
   hint: string
-  icon: 'wrench' | 'box' | 'flask' | 'id' | 'pin' | 'megaphone'
+  icon: 'wrench' | 'box' | 'flask' | 'book' | 'id' | 'pin' | 'megaphone'
 }
 
 export const stations: Station[] = [
@@ -35,6 +36,13 @@ export const stations: Station[] = [
     label: 'Blueprint Desk',
     hint: 'AI in biomedicine',
     icon: 'flask',
+  },
+  {
+    id: 'coursework',
+    path: '/coursework',
+    label: 'Course Binder',
+    hint: 'HKUST coursework',
+    icon: 'book',
   },
   {
     id: 'about',

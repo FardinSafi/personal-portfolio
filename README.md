@@ -33,6 +33,7 @@ npm run preview
 | Jobs | [`src/data/experience.ts`](src/data/experience.ts) |
 | Projects | [`src/data/projects.ts`](src/data/projects.ts) |
 | Research | [`src/data/research.ts`](src/data/research.ts) |
+| Coursework | [`src/data/coursework.ts`](src/data/coursework.ts) |
 | Skills | [`src/data/skills.ts`](src/data/skills.ts) |
 | Recommendation images | [`src/data/recommendations.ts`](src/data/recommendations.ts) + [`public/assets/`](public/assets/) |
 | CV / headshot | [`public/assets/`](public/assets/) |
@@ -64,6 +65,7 @@ If you previously used `https://fardinsafi.github.io/personal-portfolio/`, eithe
 | `/#/experience` | Tool Rack |
 | `/#/projects` | Project Crates |
 | `/#/research` | Blueprint Desk |
+| `/#/coursework` | Course Binder |
 | `/#/about` | Name Badge |
 | `/#/recommendations` | Corkboard |
 | `/#/contact` | Call Bell |

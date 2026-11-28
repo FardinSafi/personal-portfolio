@@ -1,5 +1,6 @@
 import { motion, useReducedMotion } from 'framer-motion'
 import {
+  BookOpen,
   Box,
   FlaskConical,
   IdCard,
@@ -14,6 +15,7 @@ const iconMap: Record<Station['icon'], LucideIcon> = {
   wrench: Wrench,
   box: Box,
   flask: FlaskConical,
+  book: BookOpen,
   id: IdCard,
   pin: Pin,
   megaphone: Megaphone,

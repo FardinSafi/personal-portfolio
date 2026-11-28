@@ -2,6 +2,7 @@ import { AnimatePresence } from 'framer-motion'
 import { HashRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom'
 import { About } from './pages/About'
 import { Contact } from './pages/Contact'
+import { Coursework } from './pages/Coursework'
 import { Experience } from './pages/Experience'
 import { Home } from './pages/Home'
 import { Projects } from './pages/Projects'
@@ -18,6 +19,7 @@ function AnimatedRoutes() {
         <Route path="/experience" element={<Experience />} />
         <Route path="/projects" element={<Projects />} />
         <Route path="/research" element={<Research />} />
+        <Route path="/coursework" element={<Coursework />} />
         <Route path="/about" element={<About />} />
         <Route path="/recommendations" element={<Recommendations />} />
         <Route path="/contact" element={<Contact />} />
